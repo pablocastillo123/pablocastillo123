@@ -1,15 +1,13 @@
 ## Hi I'm Pablo Castillo 👋
 
-### 🚀 Full Stack Developer | Business Intelligence Enthusiast
+### 🚀 Full Stack Developer
 
-I am a developer passionate about creating efficient and scalable web solutions. Currently, I am expanding my professional horizons by integrating strategic data analysis with **Power BI** to transform information into intelligent decision-making.
-
+I am a developer passionate about creating efficient and scalable web solutions.
 ---
 
 ### 🛠️ What I'm working on
 
 - 🔭 **Current Projects:** Refining PERN stack applications.
-- 🌱 **Specializing in:** **Power BI & Business Intelligence**. Learning to integrate data sources into interactive dashboards to generate actionable insights.
 - 👯 **Collaborations:** Open to collaborating on Full Stack projects or Data Analytics initiatives.
 ---
 
